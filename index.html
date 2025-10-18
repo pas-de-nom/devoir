@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <img src="imgae/logo.webp" alt="logo">
+        <nav>
+            <ul>
+                <li><a href="#accueil">accueil</a></li>
+                <li><a href="#programme">programme</a></li>
+                <li><a href="#intervenants">intervenants</a></li>
+                <li><a href="#tarif">tarif</a></li>
+                <li><a href="#inscription">inscription</a></li>
+            </ul>
+    </header>
+    <section id="accueil">
+        <h1>accueil</h1>
+        <p>la fiabilite est notre priorite</p>
+        <img src="imgae/1851_a3886.webp" alt=""><br>
+         <a href="#inscription">s'inscrire maintenant</a>
+    </section>
+    <section id="intervenants">
+        <ul>
+            <li>Mr konan</li>
+            <li>Dr. Smith</li>
+            <li>dr emilie</li>
+        </ul>
+        <article>
+            <h2>mr konan</h2>
+            <img src="imgae/portrait-gros-plan-tres-detaille-jeune-homme-africain-seduisant-portant-veste-noire-regardant-camera-expression-serieuse-reflechie-fond-sombre-emotions-sentiments-humains_248459-1125.webp" alt="photo de mr konan">
+            <p>role: intervenant</p>
+            <p>expert en cybersécurité avec plus de 10 ans d'expérience dans le domaine. Il a travaillé avec plusieurs entreprises de premier plan pour renforcer leurs systèmes de sécurité et protéger leurs données sensibles.</p>
+            <a href="link">LinkedIn</a>
+        </article>
+
+        <article>
+            <h2>dr smith</h2>
+            <img src="imgae/dr smith.webp" alt="photo de dr smith">
+            <p>role: intervenant</p>
+            <p>spécialiste en intelligence artificielle, le Dr Smith a contribué à de nombreuses recherches innovantes dans le domaine de l'apprentissage automatique et de la vision par ordinateur. Il est également un conférencier recherché dans les conférences technologiques internationales.</p>
+            <a href="link">LinkedIn</a>
+        </article>
+
+        <article>
+            <h2>dr emilie</h2>
+            <img src="imgae/emilie.webp" alt="photo de dr emilie">
+            <p>role: intervenant</p>
+            <p>experte en éthique de l'IA, le Dr Emilie a travaillé sur des projets visant à garantir que les systèmes d'IA sont conçus et déployés de manière éthique et responsable. Elle est également impliquée dans des initiatives visant à promouvoir la diversité et l'inclusion dans le domaine de la technologie.</p>
+            <a href="link">LinkedIn</a>
+        </article>
+    </section>
+    <section id="programme">
+        <table>
+            <thead>
+                <tr>
+                    <th>heure</th>
+                    <th>salle</th>
+                    <th colspan="2">sujet</th>
+                    <th>Orateur</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>09:00 - 10:00</td>
+                    <td>ouverture et bienvenue</td>
+                    <td>mr konan</td>
+                </tr>
+                <tr>
+                    <td>10:00 - 11:00</td>
+                    <td>atelier de travail</td>
+                    <td>dr smith</td>
+                </tr>
+                <tr>
+                    <td>11:00 - 12:00</td>
+                    <td>travail en groupe</td>
+                    <td>dr emilie</td>
+                </tr>
+            </tbody>
+        </table>        
+    </section>
+    <section id="tarif">
+        <h2>tarifs</h2>
+        <ul>
+            <li>tarif standard: 100€ : avec accès à toutes les conférences <strong>recommandé</strong></li>
+            <li>tarif etudiant: 50€ : acces limite</li>
+            <li>tarif pro (5 personnes et plus): 400€ : avec accès à toutes les conférences, suppression des pub et accès à toutes les fonctionnalités</li>
+        </ul>
+    </section>
+
+    <section id="inscription">
+        <fieldset>
+            <legend> Inscription</legend>
+            <form action="">
+            <label for="nom">nom:</label>
+            <input type="text" id="nom" name="nom" required>
+            <br>
+            <label for="prenom">prenom:</label>
+            <input type="text" id="prenom" name="prenom" required>
+            <br>
+            <label for="email">email:</label>
+            <input type="email" id="email" name="email" required>
+            <br>
+            <label for="tarif">choisir un tarif:</label>
+            <select id="tarif" name="tarif" required>
+                <option value="standard">tarif standard</option>
+                <option value="etudiant">tarif etudiant</option>
+                <option value="pro">tarif pro</option>
+            </select>
+            <br>
+            <label for="newsletter">je suis d'accord avec les conditions d'utilisation</label>
+            <input type="checkbox" id="newsletter" name="newsletter">
+            <button type="submit">s'inscrire</button>
+        </form>
+        </fieldset>
+    </section>
+</body>
+</html>
